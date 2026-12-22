@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local database and secrets
+backend/db.sqlite3
+.env
+.env.*
+!.env.example
+
+# Node and build output
+node_modules/
+frontend/web/dist/
+
+# Recovery backups and accidental nested scaffold
+*.bak
+frontend/web/frontend/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+desktop.ini
